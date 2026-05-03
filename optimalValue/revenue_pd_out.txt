@@ -1,0 +1,6 @@
+Day 1: Choice: None, Revenue: 0
+Day 2: Choice: Construction, Revenue: 5000
+Day 3: Choice: Repair, Revenue: 1000
+Day 4: Choice: Repair, Revenue: 1000
+
+Maximum revenue on day 4: 7000

@@ -1,0 +1,9 @@
+---OPTIMAL VALUES FOR SUBPROBLEMS---
+
+Day 0: 0
+Day 1: 1000
+Day 2: 5000
+Day 3: 6000
+Day 4: 7000
+
+Maximum revenue for day 4: 7000
